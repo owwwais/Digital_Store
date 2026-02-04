@@ -5,7 +5,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/145ad6cf-760f-4f21-afa2-78d11ef7bcce-500x500-iG2JZEe33CTTjbcjsdiCBugiQfpZHiGpupfsSGkO.png",
+    "image": "assets/img/icon-shipping.png",
     "category": "منتجات رقمية"
   },
   {
@@ -14,7 +14,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/acf25d71-f8f2-448a-992a-a374066355db-500x500-rOVWxVzbgowfbUjaFzwyRH2SDzvyysCZGR3fNdPz.png",
+    "image": "assets/img/icon-contacts.png",
     "category": "منتجات رقمية"
   },
   {
@@ -23,7 +23,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/59fa007a-7fcc-4539-a4b2-8474368a0b84-500x500-9yyBDapR55iE4LMw90ypik8j0kXEwiw7vQX7jktX.png",
+    "image": "assets/img/icon-salla.png",
     "category": "منتجات رقمية"
   },
   {
@@ -32,7 +32,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/521866f2-d208-493f-b27a-27980720c1b6-500x500-OGWIv3H8zCh4Ci81gC1vGx9pCI01Wv9CZa1BgsYo.png",
+    "image": "assets/img/product-2.png",
     "category": "منتجات رقمية"
   },
   {
@@ -41,7 +41,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/4f572e49-68aa-47b5-aa5b-a0888806b7ce-500x500-u2up54FK3Mxh0pJlcIXX7NjrHlGHhX5hpiM8aGSa.png",
+    "image": "assets/img/icon-canva.png",
     "category": "منتجات رقمية"
   },
   {
@@ -50,7 +50,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/9895857c-d953-4903-859b-c5ea545525c5-500x500-azHyD8OLtu9BVs4QcB9mEG9toEOCmwQeCCJjE5Xv.png",
+    "image": "assets/img/icon-social.png",
     "category": "منتجات رقمية"
   },
   {
@@ -59,7 +59,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/210942f6-5dd9-4eda-8bc3-7b7258c3cd71-500x500-2rA79JpZp8yvL1APYknIrw67ErPN4zQP3HdMvp92.png",
+    "image": "assets/img/product-1.png",
     "category": "منتجات رقمية"
   },
   {
@@ -68,7 +68,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/39c5cdf1-bc3f-4bcb-8102-3844de244373-500x500-MDiyt8yhGnj4K46TqATNy3JjG5JgdyPmpDchbvwF.png",
+    "image": "assets/img/icon-seo.png",
     "category": "منتجات رقمية"
   },
   {
@@ -77,7 +77,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/f4f25121-d059-46a6-86cd-098a6432d66e-500x500-V4OhRejhfxPOXSPBljFYEAvM6HCh3GWCfGJlfZGy.png",
+    "image": "assets/img/icon-aliexpress.png",
     "category": "منتجات رقمية"
   },
   {
@@ -86,7 +86,7 @@ const products = [
     "price": 45,
     "originalPrice": 90,
     "currency": "ر.س",
-    "image": "https://cdn.salla.sa/VqYNvZ/4069fcc8-b919-413d-b745-a77bd23fb645-500x500-A11KZTe3q5G4yCaQCkSYurtJIQiDu5KWeXDaO076.png",
+    "image": "assets/img/icon-tools.png",
     "category": "منتجات رقمية"
   }
 ];
