@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Store | تفاصيل المنتج</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Using shared header (simplified for now but normally would be an include) -->
+    <header id="header">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-cube logo-icon"></i>
+                <div class="logo-text">Digital <span>Store.</span></div>
+            </a>
+            <ul class="nav-links-desktop">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#products">المنتجات</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="privacy.html">سياسة الاستخدام</a></li>
+            </ul>
+            <div class="search-wrapper">
+                <input type="text" placeholder="ابحث...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-actions">
+                <a href="#" class="profile-btn"><i class="far fa-user"></i></a>
+                <a href="#" class="cart-btn"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></a>
+                <button class="menu-btn" id="mobileMenuBtn"><span class="bar"></span><span class="bar"></span><span
+                        class="bar"></span></button>
+            </div>
+        </div>
+    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html">من نحن</a>
+            <a href="refund.html">السياسات</a>
+        </nav>
+    </div>
+
+    <main class="product-details-page">
+        <div class="container">
+            <!-- Breadcrumbs -->
+            <div class="breadcrumbs">
+                <a href="index.html">الرئيسية</a> <span>></span>
+                <a href="index.html#products">منتجات رقمية</a> <span>></span>
+                <span id="breadcrumbTitle">...</span>
+            </div>
+
+            <div class="product-details-container">
+                <!-- Left: Info -->
+                <div class="product-info-side">
+                    <h1 id="productTitle">جاري تحميل المنتج...</h1>
+
+                    <div class="product-meta">
+                        <span class="price" id="productPrice">-- ر.س</span>
+                        <span class="old-price" id="productOldPrice">-- ر.س</span>
+                    </div>
+
+                    <div class="actions-row">
+                        <div class="action-icon"><i class="far fa-heart"></i></div>
+                        <div class="action-icon"><i class="fas fa-share-alt"></i></div>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <div class="qty-btn" onclick="updateQty(1)">+</div>
+                        <input type="text" value="1" class="qty-input" id="qtyInput" readonly>
+                        <div class="qty-btn" onclick="updateQty(-1)">-</div>
+                    </div>
+
+                    <div class="cta-buttons">
+                        <button class="btn-buy" onclick="window.open('https://salla.sa/digital-store-24', '_blank')"><i
+                                class="fas fa-wallet"></i> اشتري الآن</button>
+                        <button class="btn-add-cart" onclick="addToCartDetailed()"><i
+                                class="fas fa-shopping-basket"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <!-- Right: Image (RTL so actually Left visually) -->
+                <div class="product-image-side">
+                    <img id="productImage" src="" alt="Product Image">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>Digital Store</h2>
+                    <p>نقدم مجموعة متميزة من المنتجات الرقمية المبتكرة لتلبية احتياجاتك.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>روابط مهمة</h3>
+                    <ul>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="refund.html">سياسة الاستبدال والاسترجاع</a></li>
+                        <li><a href="privacy.html">سياسة الاستخدام والخصوصية</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div class="phones">
+                            <a href="tel:+966558330832">+966 55 833 0832</a>
+                            <a href="tel:+966558330832">966 55 833 0832</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:digitalstoree90@gmail.com">digitalstoree90@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    صنع بإتقان على | 2026 <a href="https://salla.sa" target="_blank">منصة سلة</a>
+                </div>
+                <div class="payment-methods">
+                    <div class="pay-icon mada"><img src="https://cdn.worldvectorlogo.com/logos/mada-logo.svg"
+                            alt="Mada"></div>
+                    <div class="pay-icon visa"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
+                    </div>
+                    <div class="pay-icon apple"><i class="fab fa-apple"></i> <span>Pay</span></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>تمت الإضافة للسلة بنجاح!</span>
+    </div>
+
+    <script src="assets/js/data.js"></script>
+    <script>
+        // Simple logic to load product details from URL params
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = parseInt(urlParams.get('id'));
+
+        const product = products.find(p => p.id === productId);
+
+        if (product) {
+            document.title = `${product.title} | Digital Store`;
+            document.getElementById('breadcrumbTitle').innerText = product.title;
+            document.getElementById('productTitle').innerText = product.title;
+            document.getElementById('productPrice').innerText = `${product.price} ${product.currency}`;
+            if (product.originalPrice) {
+                document.getElementById('productOldPrice').innerText = `${product.originalPrice} ${product.currency}`;
+            } else {
+                document.getElementById('productOldPrice').style.display = 'none';
+            }
+            document.getElementById('productImage').src = product.image;
+        } else {
+            document.querySelector('.product-details-container').innerHTML = '<h2>المنتج غير موجود</h2>';
+        }
+
+        function updateQty(change) {
+            const input = document.getElementById('qtyInput');
+            let val = parseInt(input.value) + change;
+            if (val < 1) val = 1;
+            input.value = val;
+        }
+
+        function addToCartDetailed() {
+            const toast = document.getElementById('toast');
+            toast.classList.add('active');
+            setTimeout(() => toast.classList.remove('active'), 3000);
+        }
+
+        // Mobile menu toggle logic specifically for this page (should be in main.js really)
+        const menuBtn = document.getElementById('mobileMenuBtn');
+        const menu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+
+    </script>
+</body>
+
+</html>
